@@ -14,8 +14,8 @@ export const profile = {
   location: 'Hyderabad, India',
   email: 'vinaybobby1122@gmail.com',
   // Replace with your real links:
-  linkedin: 'https://www.linkedin.com/in/your-profile',
-  github: 'https://github.com/your-username',
+  linkedin: 'https://www.linkedin.com/in/vinay-vallabhaneni-512688199/',
+  github: 'https://github.com/VinayVallabhaneni',
   resumeUrl: './Vinay_Java_Full_Stack_Developer_Resume.pdf', // copy your PDF into /public
 }
 
@@ -27,8 +27,8 @@ export const summary = [
 
 export const stats = [
   { value: '3+', label: 'Years experience' },
-  { value: '8+', label: 'Microservices shipped' },
-  { value: '2', label: 'Live products' },
+  { value: '15+', label: 'Microservices shipped' },
+  { value: '6', label: 'Live products' },
   { value: 'AWS', label: 'Cloud deployed' },
 ]
 
